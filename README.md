@@ -37,7 +37,7 @@ Certique-se de ter o  Node.js e o npm (gerenciador de pacotes do Node.js) instal
 Abra o terminal e execute o seguinte comando para clonar o repositório:
 
 ```
-git clone https://github.com/V1T0R-CM/projetoagoraadvocacy.git
+git clone https://github.com/V1T0R-D3V/projetoagoraadvocacy.git
 ```
 
 ### Back-end (Django):
